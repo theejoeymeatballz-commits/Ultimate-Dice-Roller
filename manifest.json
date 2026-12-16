@@ -23,6 +23,22 @@
       "type": "image/png",
       "purpose": "any"
     }
+  ],
+  "screenshots": [
+    {
+      "src": "./casino.png",
+      "type": "image/png",
+      "label": "Casino Dice"
+    },
+    {
+      "src": "./popomatic.png",
+      "type": "image/png",
+      "label": "Pop-O-Matic"
+    },
+    {
+      "src": "./backgammon.png",
+      "type": "image/png",
+      "label": "Backgammon"
+    }
   ]
 }
-
